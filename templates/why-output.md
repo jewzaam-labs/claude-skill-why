@@ -30,6 +30,7 @@ Key inputs from the user (from the batched AskUserQuestion round, plus anything 
 ### Why 1: {{seed question, restated cleanly}}
 
 **Evidence**
+
 - Standards: {{one-line finding(s), cite path}} *(or "no standards directly apply")*
 - Local docs: {{one-line finding(s), cite path}} *(or "no project docs cover this")*
 - Code: {{one-line finding(s), cite path:line, commit sha if relevant}} *(or "n/a — not a code question")*
@@ -44,6 +45,7 @@ Key inputs from the user (from the batched AskUserQuestion round, plus anything 
 ### Why 2: Why is {{answer to Why 1}}?
 
 **Evidence**
+
 - Standards: ...
 - Local docs: ...
 - Code: ...

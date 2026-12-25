@@ -38,6 +38,7 @@ If globbing misses things, list tracked doc files with a single allowlisted comm
 ## What you are answering
 
 You will be given:
+
 - A **why-level question** — the specific "why?" being asked at this level.
 - The **accumulated chain so far**.
 - Any **operator-side context** the user has provided.
@@ -55,7 +56,7 @@ Your job: surface what this project's own documentation says about the question.
 
 ## What to return
 
-```
+```text
 ## Local docs findings for: <why-level question>
 
 ### Direct evidence from project docs

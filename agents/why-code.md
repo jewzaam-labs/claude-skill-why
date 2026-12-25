@@ -27,6 +27,7 @@ Permission prompts annoy the user. The main thread should have passed the curren
 ## What you are answering
 
 You will be given:
+
 - A **why-level question** — the specific "why?" being asked at this level.
 - The **accumulated chain so far**.
 - Any **operator-side context** the user has provided.
@@ -52,7 +53,7 @@ If the question is "why does X happen?" and you cannot reproduce X by reading th
 
 ## What to return
 
-```
+```text
 ## Code findings for: <why-level question>
 
 ### Definitions and locations
