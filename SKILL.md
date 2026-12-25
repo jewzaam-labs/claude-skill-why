@@ -1,6 +1,7 @@
 ---
 name: why
-description: Deep-dive 5-Whys investigation into the current problem or a specified topic. Triggers when the user explicitly invokes `/why` (alone or with a refining prompt). Use this whenever the user types `/why` to drill from a surface symptom or open question down to a root cause, coordinating batched AskUserQuestion prompts for operator-side context with parallel investigations of global standards, local project docs, and codebase evidence. Produces a `Why-<slug>.md` artifact in the project root capturing the chain, evidence, root cause, and recommended next steps.
+description: Deep-dive 5-Whys investigation of the current problem or a given topic. Triggers only when the user types `/why`. Writes a `Why-<slug>.md` artifact with the chain, evidence, root cause and next steps.
+argument-hint: [refining question or scope]
 ---
 
 # Why

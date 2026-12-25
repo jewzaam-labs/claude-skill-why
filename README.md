@@ -8,15 +8,11 @@ License: Apache 2.0 (see `LICENSE`).
 
 ## Layout
 
-```
-SKILL.md                    # skill definition (loaded when /why fires)
-agents/
-  why-standards.md          # agent: ~/source/standards/ + global CLAUDE.md
-  why-local-docs.md         # agent: project CLAUDE.md, README, ADRs, docs/
-  why-code.md               # agent: code + git log/blame
-templates/
-  why-output.md             # output artifact template
-```
+- [SKILL.md](SKILL.md): skill definition (loaded when /why fires)
+- [agents/why-standards.md](agents/why-standards.md): agent for ~/source/standards/ and global CLAUDE.md
+- [agents/why-local-docs.md](agents/why-local-docs.md): agent for project CLAUDE.md, README, ADRs, docs/
+- [agents/why-code.md](agents/why-code.md): agent for code and git log/blame
+- [templates/why-output.md](templates/why-output.md): output artifact template
 
 ## Install
 
