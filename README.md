@@ -62,7 +62,7 @@ If the agents are missing, the skill will refuse to dispatch correctly. Re-check
 
 ## Usage
 
-```
+```text
 /why
 /why <a refining question or scope hint>
 ```

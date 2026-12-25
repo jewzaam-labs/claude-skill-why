@@ -34,6 +34,7 @@ On Windows the home is `C:\Users\<user>\` — resolve `~` accordingly via the sh
 ## What you are answering
 
 You will be given:
+
 - A **why-level question** — the specific "why?" being asked at this level.
 - The **accumulated chain so far** — prior why-levels and their answers, so you can see what has already been established.
 - Any **operator-side context** the user has provided.
@@ -52,7 +53,7 @@ Your job: surface the rules, principles, or patterns from the standards that bea
 
 A short structured report. No filler, no preamble.
 
-```
+```text
 ## Standards findings for: <why-level question>
 
 ### Directly applicable rules
